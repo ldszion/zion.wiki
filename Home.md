@@ -1,4 +1,4 @@
-#Bem vindo ao projeto Zion.
+#Requisitos do projeto Zion.
 
 ### Regras de permissões
 **Coisas que um usuário comum pode fazer**
