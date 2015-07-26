@@ -28,6 +28,7 @@
 
 ### Regras de Negócio
 **Remoção de Unidades**
+
 Quando uma unidade é removida todos os dados relacionados a unidade em si são removidas, isto inclui:
 - usuários
 - inscrições
