@@ -34,3 +34,8 @@ Quando uma unidade é removida todos os dados relacionados a unidade em si são 
 - eventos
 - e outras unidades, em caso de região e estaca.
 
+### Requisitos para os Eventos
+- Os eventos podem ser classificados como **público** ou **privado** como o facebook.
+- Podem participar de um evento aqueles que foram convidados a participar.
+- Todo o evento tem o criador que é quem gerencia os eventos.
+- O criador pode convidar regiões, estacas, alas inteiras e usuários para participar do evento.
